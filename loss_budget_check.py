@@ -5,9 +5,6 @@ Model: every loss is a beam splitter with transmissivity tau = |S21|^2.
 The lost fraction (1 - tau) is replaced by a thermal mode with N photons
 (Planck occupation at the temperature of whatever absorbs / radiates that power).
 
-Convention: quadrature variance of vacuum = 1  (Gonzalez-Raya convention).
-Fesquet et al. use vacuum = 1/4; their noise threshold is converted below.
-
 References
  [A] T. Gonzalez-Raya, M. Sanz, Quantum 6, 783 (2022)            - coplanar antenna
  [B] T. Gonzalez-Raya et al., Phys. Rev. Applied 18, 044002 (2022) - entanglement distribution
